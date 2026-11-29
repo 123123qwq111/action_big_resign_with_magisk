@@ -6,7 +6,7 @@ else
 fi
 
 #if [ "$FILE_SIZE" -ge "$SIZE_LIMIT" ]; then
-    #cp -f ../magisk.apk zzz/assets/stub.apk
+    cp -f ../magisk.apk zzz/assets/stub.apk
 #fi
 
 # Flags
