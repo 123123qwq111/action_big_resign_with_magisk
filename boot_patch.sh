@@ -5,9 +5,9 @@ else
     FILE_SIZE=$(stat -c%s boot.img)
 fi
 
-if [ "$FILE_SIZE" -ge "$SIZE_LIMIT" ]; then
+#if [ "$FILE_SIZE" -ge "$SIZE_LIMIT" ]; then
     cp -f ../magisk.apk zzz/assets/stub.apk
-fi
+#fi
 
 # Flags
 export KEEPVERITY=true
